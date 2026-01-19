@@ -1,0 +1,111 @@
+2025-10-07 12:51:32,180 - INFO - TensorFlow version: 2.16.1
+2025-10-07 12:51:32,200 - INFO - Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+2025-10-07 12:51:32,207 - INFO - Processing dataset at C:\organized_plant_dataset
+2025-10-07 12:59:43,899 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00474_bacteriose 1.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00474_bacteriose 1.JPG')
+2025-10-07 12:59:44,027 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00475_bacteriose 10.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00475_bacteriose 10.JPG')
+2025-10-07 12:59:44,143 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00476_bacteriose 11.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00476_bacteriose 11.JPG')
+2025-10-07 12:59:44,254 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00477_bacteriose 2.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00477_bacteriose 2.JPG')
+2025-10-07 12:59:44,383 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00478_bacteriose 3.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00478_bacteriose 3.JPG')
+2025-10-07 12:59:44,502 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00479_bacteriose 4.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00479_bacteriose 4.JPG')
+2025-10-07 12:59:44,618 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00480_bacteriose 5.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00480_bacteriose 5.JPG')
+2025-10-07 12:59:44,732 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00481_bacteriose 6.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00481_bacteriose 6.JPG')
+2025-10-07 12:59:44,838 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00482_bacteriose 7.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00482_bacteriose 7.JPG')
+2025-10-07 12:59:44,958 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00483_bacteriose 8.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00483_bacteriose 8.JPG')
+2025-10-07 12:59:45,065 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00484_bacteriose 9.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00484_bacteriose 9.JPG')
+2025-10-07 12:59:45,212 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Cassava_Bacterial_Blight\00485_bacteriose mandioca1.JPG ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Cassava_Bacterial_Blight\\00485_bacteriose mandioca1.JPG')
+2025-10-07 13:03:09,643 - WARNING - Malformed or corrupted image: C:\organized_plant_dataset\Corn_Common_Rust\00087_Corn rust leaf (73).jpg ([WinError 32] The process cannot access the file because it is being used by another process: 'C:\\organized_plant_dataset\\Corn_Common_Rust\\00087_Corn rust leaf (73).jpg')
+2025-10-07 13:21:21,958 - INFO - Converted 83138 images to standard JPEG.
+2025-10-07 13:21:21,962 - WARNING - Found 13 malformed images.
+2025-10-07 13:21:21,972 - INFO - List of malformed images saved to malformed_images.txt
+2025-10-07 13:21:22,015 - INFO - Preparing datasets...
+2025-10-07 13:21:27,323 - INFO - Classes found: ['Apple_Black_Rot', 'Apple_Cedar_Rust', 'Apple_Healthy', 'Apple_Scab', 'Apple__Apple_scab', 'Apple__Black_rot', 'Apple__Cedar_apple_rust', 'Apple__healthy', 'Banana_LSD', 'Bell_Pepper', 'Black_Pepper', 'Blueberry__healthy', 'Brinjal', 'Cassava_Bacterial_Blight', 'Cassava_Brown_Streak', 'Cassava_Healthy', 'Cassava_Mosaic', 'Cherry_Healthy', 'Cherry_Powdery_Mildew', 'Cherry_including_sour__Powdery_mildew', 'Cherry_including_sour__healthy', 'Chili_Healthy', 'Chili_Leaf_Curl', 'Chili_Leaf_Spot', 'Chili_Whitefly', 'Coffee_Cercospora_Leaf_Spot', 'Coffee_Healthy', 'Coffee_Red_Spider_Mite', 'Coffee_Rust', 'Corn_Common_Rust', 'Corn_Gray_Leaf_Spot', 'Corn_Healthy', 'Corn_Northern_Blight', 'Corn_maize__Cercospora_leaf_spot_Gray_leaf_spot', 'Corn_maize__Common_rust', 'Corn_maize__Northern_Leaf_Blight', 'Corn_maize__healthy', 'Cotton_Diseased', 'Cucumber_Diseased', 'Cucumber_Healthy', 'Grape_Black_Measles', 'Grape__Black_rot', 'Grape__Esca_Black_Measles', 'Grape__Leaf_blight_Isariopsis_Leaf_Spot', 'Grape__healthy', 'Orange__Haunglongbing_Citrus_greening', 'Peach__Bacterial_spot', 'Peach__healthy', 'Pepper_bell__Bacterial_spot', 'Pepper_bell__healthy', 'Potato__Early_blight', 'Potato__Late_blight', 'Potato__healthy', 'Raspberry__healthy', 'Soybean__healthy', 'Squash__Powdery_mildew', 'Strawberry__Leaf_scorch', 'Strawberry__healthy', 'Tomato__Bacterial_spot', 'Tomato__Early_blight', 'Tomato__Late_blight', 'Tomato__Leaf_Mold', 'Tomato__Septoria_leaf_spot', 'Tomato__Spider_mites_Two-spotted_spider_mite', 'Tomato__Target_Spot', 'Tomato__Tomato_Yellow_Leaf_Curl_Virus', 'Tomato__Tomato_mosaic_virus', 'Tomato__healthy']
+2025-10-07 13:21:27,325 - INFO - Training samples: 66547
+2025-10-07 13:21:27,325 - INFO - Validation samples: 16604
+2025-10-07 13:21:27,484 - INFO - Class weights computed for imbalanced classes.
+2025-10-07 13:21:27,485 - INFO - Building efficientnet model...
+2025-10-07 13:21:34,664 - ERROR - Failed to build model: Shape mismatch in layer #1 (named stem_conv)for weight stem_conv/kernel. Weight expects shape (3, 3, 1, 32). Received saved weight with shape (3, 3, 3, 32)
+2025-10-07 14:37:52,842 - INFO - TensorFlow version: 2.16.1
+2025-10-07 14:37:52,850 - INFO - Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+2025-10-07 14:37:52,852 - INFO - Processing dataset at C:\organized_plant_dataset
+2025-10-07 15:14:30,620 - INFO - Converted 83151 images to standard JPEG.
+2025-10-07 15:14:30,727 - INFO - Preparing datasets...
+2025-10-07 15:14:34,763 - INFO - Classes found: ['Apple_Black_Rot', 'Apple_Cedar_Rust', 'Apple_Healthy', 'Apple_Scab', 'Apple__Apple_scab', 'Apple__Black_rot', 'Apple__Cedar_apple_rust', 'Apple__healthy', 'Banana_LSD', 'Bell_Pepper', 'Black_Pepper', 'Blueberry__healthy', 'Brinjal', 'Cassava_Bacterial_Blight', 'Cassava_Brown_Streak', 'Cassava_Healthy', 'Cassava_Mosaic', 'Cherry_Healthy', 'Cherry_Powdery_Mildew', 'Cherry_including_sour__Powdery_mildew', 'Cherry_including_sour__healthy', 'Chili_Healthy', 'Chili_Leaf_Curl', 'Chili_Leaf_Spot', 'Chili_Whitefly', 'Coffee_Cercospora_Leaf_Spot', 'Coffee_Healthy', 'Coffee_Red_Spider_Mite', 'Coffee_Rust', 'Corn_Common_Rust', 'Corn_Gray_Leaf_Spot', 'Corn_Healthy', 'Corn_Northern_Blight', 'Corn_maize__Cercospora_leaf_spot_Gray_leaf_spot', 'Corn_maize__Common_rust', 'Corn_maize__Northern_Leaf_Blight', 'Corn_maize__healthy', 'Cotton_Diseased', 'Cucumber_Diseased', 'Cucumber_Healthy', 'Grape_Black_Measles', 'Grape__Black_rot', 'Grape__Esca_Black_Measles', 'Grape__Leaf_blight_Isariopsis_Leaf_Spot', 'Grape__healthy', 'Orange__Haunglongbing_Citrus_greening', 'Peach__Bacterial_spot', 'Peach__healthy', 'Pepper_bell__Bacterial_spot', 'Pepper_bell__healthy', 'Potato__Early_blight', 'Potato__Late_blight', 'Potato__healthy', 'Raspberry__healthy', 'Soybean__healthy', 'Squash__Powdery_mildew', 'Strawberry__Leaf_scorch', 'Strawberry__healthy', 'Tomato__Bacterial_spot', 'Tomato__Early_blight', 'Tomato__Late_blight', 'Tomato__Leaf_Mold', 'Tomato__Septoria_leaf_spot', 'Tomato__Spider_mites_Two-spotted_spider_mite', 'Tomato__Target_Spot', 'Tomato__Tomato_Yellow_Leaf_Curl_Virus', 'Tomato__Tomato_mosaic_virus', 'Tomato__healthy']
+2025-10-07 15:14:34,763 - INFO - Training samples: 66547
+2025-10-07 15:14:34,763 - INFO - Validation samples: 16604
+2025-10-07 15:14:34,992 - INFO - Class weights computed for imbalanced classes.
+2025-10-07 15:14:34,992 - INFO - Building efficientnet model...
+2025-10-07 15:14:41,059 - ERROR - Failed to build model: Shape mismatch in layer #1 (named stem_conv)for weight stem_conv/kernel. Weight expects shape (3, 3, 1, 32). Received saved weight with shape (3, 3, 3, 32)
+2025-10-07 16:07:44,626 - INFO - TensorFlow version: 2.17.0
+2025-10-07 16:07:44,643 - INFO - Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+2025-10-07 16:07:44,650 - INFO - ======================================================================
+2025-10-07 16:07:44,652 - INFO - PLANT DISEASE DETECTION - TRAINING STARTED
+2025-10-07 16:07:44,652 - INFO - ======================================================================
+2025-10-07 16:07:44,653 - INFO - Dataset: C:\organized_plant_dataset
+2025-10-07 16:07:44,653 - INFO - Model: efficientnet
+2025-10-07 16:07:44,654 - INFO - Image size: 128x128
+2025-10-07 16:07:44,655 - INFO - Batch size: 8
+2025-10-07 16:07:44,655 - INFO - Total epochs: 20 + 80 = 100
+2025-10-07 16:07:44,656 - INFO - Cleaning dataset...
+2025-10-07 16:08:01,215 - INFO - Removed 0 non-image files
+2025-10-07 16:08:01,216 - INFO - Checking and fixing images...
+2025-10-07 16:37:41,908 - INFO - Converted 0 images to JPEG
+2025-10-07 16:37:42,094 - INFO - Preparing datasets...
+2025-10-07 16:37:48,435 - INFO - Found 68 classes: ['Apple_Black_Rot', 'Apple_Cedar_Rust', 'Apple_Healthy', 'Apple_Scab', 'Apple__Apple_scab']...
+2025-10-07 16:37:48,448 - INFO - Training samples: 66547
+2025-10-07 16:37:48,448 - INFO - Validation samples: 16604
+2025-10-07 16:37:48,681 - INFO - Class weights computed
+2025-10-07 16:37:48,682 - INFO - Building efficientnet model...
+2025-10-07 17:20:36,645 - WARNING - Mixed precision compatibility check (mixed_float16): WARNING
+The dtype policy mixed_float16 may run slowly because this machine does not have a GPU. Only Nvidia GPUs with compute capability of at least 7.0 run quickly with mixed_float16.
+If you will use compatible GPU(s) not attached to this host, e.g. by running a multi-worker model, you can ignore this warning. This message will only be logged once
+2025-10-07 17:20:36,646 - INFO - TensorFlow version: 2.10.0
+2025-10-07 17:20:36,646 - INFO - Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+2025-10-07 17:20:36,648 - INFO - ======================================================================
+2025-10-07 17:20:36,648 - INFO - PLANT DISEASE DETECTION - TRAINING STARTED
+2025-10-07 17:20:36,648 - INFO - ======================================================================
+2025-10-07 17:20:36,648 - INFO - Dataset: C:\organized_plant_dataset
+2025-10-07 17:20:36,649 - INFO - Model: efficientnet
+2025-10-07 17:20:36,649 - INFO - Image size: 128x128
+2025-10-07 17:20:36,649 - INFO - Batch size: 8
+2025-10-07 17:20:36,649 - INFO - Total epochs: 20 + 100 = 120
+2025-10-07 17:20:36,649 - INFO - Cleaning dataset...
+2025-10-07 17:20:41,927 - INFO - Removed 0 non-image files
+2025-10-07 17:20:41,927 - INFO - Checking and fixing images...
+2025-10-07 17:27:48,131 - INFO - Converted 0 images to JPEG
+2025-10-07 17:27:48,134 - INFO - Preparing datasets...
+2025-10-07 17:27:52,623 - INFO - Found 68 classes: ['Apple_Black_Rot', 'Apple_Cedar_Rust', 'Apple_Healthy', 'Apple_Scab', 'Apple__Apple_scab']...
+2025-10-07 17:27:52,624 - INFO - Training samples: 66547
+2025-10-07 17:27:52,625 - INFO - Validation samples: 16604
+2025-10-07 17:27:52,660 - INFO - Class weights computed
+2025-10-07 17:27:52,660 - INFO - Building efficientnet model...
+2025-10-07 17:27:59,500 - INFO - Model compiled successfully
+2025-10-07 17:27:59,523 - INFO - Total parameters: 4,747,495
+2025-10-07 17:27:59,524 - INFO - ======================================================================
+2025-10-07 17:27:59,524 - INFO - PHASE 1: Training classification head (base model frozen)
+2025-10-07 17:27:59,525 - INFO - ======================================================================
+2025-10-07 17:27:59,882 - WARNING - Model failed to serialize as JSON. Ignoring... Unable to serialize [2.0896919 2.1128857 2.1081853] to JSON. Unrecognized type <class 'tensorflow.python.framework.ops.EagerTensor'>.
+2025-10-07 19:34:35,564 - WARNING - Mixed precision compatibility check (mixed_float16): WARNING
+The dtype policy mixed_float16 may run slowly because this machine does not have a GPU. Only Nvidia GPUs with compute capability of at least 7.0 run quickly with mixed_float16.
+If you will use compatible GPU(s) not attached to this host, e.g. by running a multi-worker model, you can ignore this warning. This message will only be logged once
+2025-10-07 19:34:35,566 - INFO - TensorFlow version: 2.10.0
+2025-10-07 19:34:35,566 - INFO - Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+2025-10-07 19:34:35,571 - INFO - ======================================================================
+2025-10-07 19:34:35,572 - INFO - PLANT DISEASE DETECTION - TRAINING STARTED
+2025-10-07 19:34:35,572 - INFO - ======================================================================
+2025-10-07 19:34:35,573 - INFO - Dataset: C:\organized_plant_dataset
+2025-10-07 19:34:35,574 - INFO - Model: efficientnet
+2025-10-07 19:34:35,574 - INFO - Image size: 128x128
+2025-10-07 19:34:35,575 - INFO - Batch size: 8
+2025-10-07 19:34:35,575 - INFO - Total epochs: 10 + 40 = 50
+2025-10-07 19:34:35,579 - INFO - Preparing datasets...
+2025-10-07 19:34:41,166 - INFO - Found 68 classes: ['Apple_Black_Rot', 'Apple_Cedar_Rust', 'Apple_Healthy', 'Apple_Scab', 'Apple__Apple_scab']...
+2025-10-07 19:34:41,167 - INFO - Training samples: 66547
+2025-10-07 19:34:41,168 - INFO - Validation samples: 16604
+2025-10-07 19:34:41,179 - INFO - Class weights computed
+2025-10-07 19:34:41,180 - INFO - Building efficientnet model...
+2025-10-07 19:34:44,473 - INFO - Model compiled successfully
+2025-10-07 19:34:44,477 - INFO - Total parameters: 4,747,495
+2025-10-07 19:34:44,477 - INFO - ======================================================================
+2025-10-07 19:34:44,478 - INFO - PHASE 1: Training classification head (base model frozen)
+2025-10-07 19:34:44,478 - INFO - ======================================================================
+2025-10-07 19:34:44,639 - WARNING - Model failed to serialize as JSON. Ignoring... Unable to serialize [2.0896919 2.1128857 2.1081853] to JSON. Unrecognized type <class 'tensorflow.python.framework.ops.EagerTensor'>.

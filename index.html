@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Farming Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- 🌾 HEADER -->
+    <div class="header">
+      <h1 id="appTitle">🌾 AI Farming Chatbot Assistant</h1>
+      <p>Your Smart Farming Companion</p>
+    </div>
+
+    <!-- 🌍 GLOBAL LANGUAGE DROPDOWN -->
+    <div class="language-selector">
+      <h2>Select Your Language / अपनी भाषा चुनें</h2>
+      <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="te">తెలుగు (Telugu)</option>
+        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+        <option value="ml">മലയാളം (Malayalam)</option>
+        <option value="mr">मराठी (Marathi)</option>
+        <option value="bn">বাংলা (Bengali)</option>
+        <option value="gu">ગુજરાતી (Gujarati)</option>
+        <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+      </select>
+    </div>
+
+    <!-- 🌱 WELCOME SCREEN -->
+    <div id="welcomeScreen" class="screen active">
+      <div class="welcome-content">
+        <h2 id="welcomeTitle">Welcome to AI Farming Assistant</h2>
+        <p id="welcomeText">Get instant plant disease detection, treatment plans, and farming advice</p>
+
+        <div class="btn-group">
+          <button class="btn btn-primary" id="signupBtn" onclick="showScreen('signupScreen')">Create Account</button>
+          <button class="btn btn-secondary" id="loginBtn" onclick="showScreen('loginScreen')">Login</button>
+        </div>
+
+        <!-- Voice Login Button -->
+        <div style="margin-top: 25px; padding-top: 20px; border-top: 2px dashed #ddd; text-align: center;">
+          <p style="color: #888; margin-bottom: 12px; font-size: 0.95em;">OR</p>
+          <button type="button" class="btn btn-voice" onclick="startVoiceLogin()">
+            🎤 Login with Voice
+          </button>
+        </div>
+
+        <!-- Voice Signup Button -->
+        <div style="margin-top: 15px; text-align:center;">
+          <button type="button" class="btn btn-primary" onclick="startVoiceSignup()">
+            🎤 Voice Signup (For Farmers)
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 📝 SIGNUP SCREEN (Normal Signup) -->
+    <div id="signupScreen" class="screen">
+      <h2 id="signupTitle">Create Your Account</h2>
+      <form id="signupForm" class="form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" id="firstname" required />
+          </div>
+          <div class="form-group">
+            <label>Middle Name</label>
+            <input type="text" id="middlename" />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" id="lastname" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="signup_email" required />
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="text" id="phone" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>DOB</label>
+            <input type="date" id="dob" required />
+          </div>
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" id="age" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Location</label>
+            <input type="text" id="location" required />
+          </div>
+          <div class="form-group">
+            <label>State</label>
+            <input type="text" id="state" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Land Size (acres)</label>
+            <input type="number" id="landsize" required />
+          </div>
+          <div class="form-group">
+            <label>Current Crop</label>
+            <input type="text" id="currentcrop" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="signup_password" required />
+          </div>
+          <div class="form-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirm_password" required />
+          </div>
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary">Register</button>
+          <button type="button" class="btn btn-secondary" onclick="showScreen('welcomeScreen')">Back</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- 🔐 LOGIN SCREEN -->
+    <div id="loginScreen" class="screen">
+      <h2 id="loginTitle">Login to Your Account</h2>
+      <form id="loginForm" class="form">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="login_email" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="login_password" required />
+        </div>
+
+        <div class="btn-group">
+          <button type="submit" class="btn btn-primary">Login</button>
+          <button type="button" class="btn btn-secondary" onclick="showScreen('welcomeScreen')">Back</button>
+        </div>
+
+        <!-- Voice Login Option -->
+        <div style="margin-top: 20px; text-align: center; padding-top: 15px; border-top: 1px dashed #ddd;">
+          <p style="color: #888; margin-bottom: 8px; font-size: 0.9em;">OR</p>
+          <button type="button" class="btn btn-voice" onclick="startVoiceLogin()">
+            🎤 Login with Voice
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- 🎤 VOICE SIGNUP SCREEN -->
+<div id="voiceSignupScreen" class="screen">
+  <h2 id="voiceSignupTitle" style="text-align: center; color: #2c5f2d; margin-bottom: 30px;">
+    🎤 Voice Signup for Farmers
+  </h2>
+
+  <div class="voice-signup-container">
+    <div class="voice-instruction-box" id="voiceInstructionBox">
+      <h3 id="voiceHowTitle">📢 How Voice Signup Works</h3>
+
+      <p id="voiceStep1"><strong>Step 1:</strong> Click "Start Voice Signup" button below</p>
+      <p id="voiceStep2"><strong>Step 2:</strong> I will ask you questions one by one</p>
+      <p id="voiceStep3"><strong>Step 3:</strong> Speak clearly after each question</p>
+      <p id="voiceStep4"><strong>Step 4:</strong> Your account will be created automatically!</p>
+    </div>
+
+    <div id="voiceQuestionContainer" style="display:none;">
+      <div id="voiceQuestion" class="voice-question">Ready to start...</div>
+      <div id="voiceResponse" class="voice-response">Preparing...</div>
+    </div>
+
+    <div class="btn-group">
+      <button id="startVoiceBtn" class="btn btn-primary" style="font-size: 1.2em; padding: 18px 45px;" onclick="beginVoiceSignupProcess()">
+        🎤 Start Voice Signup
+      </button>
+      <button class="btn btn-secondary" onclick="showScreen('welcomeScreen')">Back to Home</button>
+    </div>
+  </div>
+</div>
+
+    <!-- 🤖 CHATBOT SCREEN -->
+    <div id="chatbotScreen" class="screen">
+      <div class="chat-header">
+        <h2 id="chatTitle">AI Farming Assistant</h2>
+        <div>
+          <span id="userNameDisplay" style="margin-right: 15px; color: #666;"></span>
+          <button class="btn btn-small" onclick="logout()">Logout</button>
+        </div>
+      </div>
+
+      <div class="chat-container">
+        <div id="chatMessages" class="chat-messages"></div>
+
+        <div class="chat-input-area">
+          <div class="image-upload-section">
+            <label for="imageUpload" class="upload-btn">📷 Upload Plant Image</label>
+            <input type="file" id="imageUpload" accept="image/*" onchange="handleImageUpload(event)" style="display:none;">
+          </div>
+
+          <div class="input-container">
+            <input type="text" id="messageInput" placeholder="Type your question here..." />
+            <button class="btn-send" onclick="sendMessage()">📤</button>
+            <button class="btn-mic-chat" onclick="startVoiceQuestion()">🎤</button>
+            <button class="btn-speaker" onclick="toggleVoiceResponse()" id="voiceToggle">🔊</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

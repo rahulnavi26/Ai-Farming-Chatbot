@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmAI - Plant Disease Detection</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="right-panel" id="dashboard">
+            <a href="#" class="logout">← Logout</a>
+            <h1>🌱 FarmAI Dashboard</h1>
+            <h2>AI-Powered Plant Disease Detection & Treatment</h2>
+            <p>Welcome back, Farmer!</p>
+            <div class="upload-section">
+                <h3>📷 Upload Plant Photo</h3>
+                <p>Drag & drop or click to select an image for AI analysis</p>
+                <input type="file" id="plantImage" accept="image/*">
+                <button onclick="analyzeImage()">Analyze</button>
+            </div>
+            <div id="resultSection" style="display: none; margin-top: 20px;">
+                <h3>Analysis Results</h3>
+                <p><strong>Disease:</strong> <span id="disease"></span></p>
+                <p><strong>Confidence:</strong> <span id="confidence"></span></p>
+                <p><strong>Description:</strong> <span id="description"></span></p>
+                <h4>Symptoms:</h4>
+                <ul id="symptoms"></ul>
+                <h4>Treatments:</h4>
+                <ul id="treatments"></ul>
+            </div>
+        </div>
+    </div>
+    <script>
+        async function analyzeImage() {
+            const fileInput = document.getElementById('plantImage');
+            const resultSection = document.getElementById('resultSection');
+            const disease = document.getElementById('disease');
+            const confidence = document.getElementById('confidence');
+            const description = document.getElementById('description');
+            const symptomsList = document.getElementById('symptoms');
+            const treatmentsList = document.getElementById('treatments');
+            if (!fileInput.files[0]) {
+                alert('Please select an image.');
+                return;
+            }
+            const formData = new FormData();
+            formData.append('image', fileInput.files[0]);
+            try {
+                const response = await fetch('http://localhost:5000/api/analyze', {
+                    method: 'POST',
+                    body: formData
+                });
+                if (!response.ok) {
+                    throw new Error('Analysis failed. Check if server is running.');
+                }
+                const data = await response.json();
+                resultSection.style.display = 'block';
+                disease.textContent = data.disease || 'Unknown';
+                confidence.textContent = data.confidence || 'N/A';
+                description.textContent = data.description || 'No description available';
+                symptomsList.innerHTML = '';
+                data.symptoms.forEach(symptom => {
+                    const li = document.createElement('li');
+                    li.textContent = symptom;
+                    symptomsList.appendChild(li);
+                });
+                treatmentsList.innerHTML = '';
+                data.treatments.forEach(treatment => {
+                    const li = document.createElement('li');
+                    li.textContent = treatment;
+                    treatmentsList.appendChild(li);
+                });
+            } catch (error) {
+                alert('Error: ' + error.message);
+                console.error(error);
+            }
+        }
+    </script>
+</body>
+</html>
