@@ -1,1 +1,8 @@
-node_modules
+plant_env/
+venv/
+node_modules/
+__pycache__/
+training_outputs/
+*.pyc
+*.h5
+.env
